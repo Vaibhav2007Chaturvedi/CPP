@@ -45,6 +45,7 @@ int main()
     Node* root=createTree();
     cout<<"\nPreOrder Binary Tree\n";
     preorder(root);
+
     
     return 0;
 }
